@@ -6,5 +6,14 @@ import { Component } from '@angular/core';
   styleUrls: ['./app.component.scss']
 })
 export class AppComponent {
-  title = 'to-do-list-16-ang';
+  taskArray: Array<{ id: number, text: string, completed: boolean }> = [];
+
+  addTask(task: string) {
+    const newTask = {
+      id: this.taskArray.length + 1,
+      text: task,
+      completed: false
+    }
+    this.taskArray.push(newTask);
+  }
 }
