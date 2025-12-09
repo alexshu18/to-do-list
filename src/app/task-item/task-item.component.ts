@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import {Component, Input} from '@angular/core';
 
 @Component({
   selector: 'app-task-item',
@@ -6,5 +6,5 @@ import { Component } from '@angular/core';
   styleUrls: ['./task-item.component.scss']
 })
 export class TaskItemComponent {
-
+  @Input() task:any;
 }

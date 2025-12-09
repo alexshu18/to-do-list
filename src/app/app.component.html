@@ -1,2 +1,6 @@
-<app-task-item></app-task-item>
 <app-task-form (newTask)="addTask($event)"></app-task-form>
+<app-task-item
+*ngFor = "let task of taskArray"
+[task] = "task"
+></app-task-item>
+
