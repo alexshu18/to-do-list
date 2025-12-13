@@ -1,3 +1,36 @@
 .text-tasks {
-  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2px;
+}
+
+.button {
+  padding: 4px;
+
+  &:hover {
+    cursor: pointer;
+  }
+}
+
+.button-complete {
+  @extend .button;
+
+  &:hover {
+    background-color: green;
+  }
+}
+
+
+.button-delete {
+  @extend .button;
+
+  &:hover {
+    background-color: red;
+  }
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
 }

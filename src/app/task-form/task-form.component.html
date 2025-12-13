@@ -1,4 +1,4 @@
-<div class="input-form">
+<div class="input-form" (keydown.enter)="addNewTask()">
 <input type="text" placeholder = "Enter your task" [(ngModel)]= "taskText" >
 <button (click) = "addNewTask()">Add</button>
 </div>

@@ -1,1 +1,5 @@
-<p class="text-tasks">{{task.text}}</p>
+<div class="text-tasks">
+  <p [class.completed] = "task.completed">{{ task.text }}</p>
+  <button class="button button-complete" (click)="markCompleted()">Completed</button>
+  <button class="button button-delete" (click)="deleteTaskArray()">Delete</button>
+</div>

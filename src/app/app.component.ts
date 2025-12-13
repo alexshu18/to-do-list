@@ -16,4 +16,15 @@ export class AppComponent {
     }
     this.taskArray.push(newTask);
   }
+
+  onToggleComplete(id: number) {
+    const findTask = this.taskArray.find(task => task.id === id);
+    if (findTask) {
+      findTask.completed = !findTask.completed;
+    }
+  }
+
+  deleteTaskFromArray(id: number) {
+    this.taskArray = this.taskArray.filter(task => task.id !== id);
+  }
 }
